@@ -1,0 +1,112 @@
+
+# 🍬 Candy Crush Clone
+
+A browser-based match-three puzzle game inspired by Candy Crush, built using HTML, CSS and JavaScript.
+
+Swap adjacent candies, match three or more of the same colour, earn points and create chain reactions!
+
+## 🎮 Features
+
+- 🍭 9×9 interactive candy board
+- 🖱️ Drag-and-drop controls
+- 🔄 Smooth candy swapping animations
+- 💥 Automatic candy matching and removal
+- ⬇️ Falling candy animations
+- ✨ Automatic candy generation
+- 🏆 Live scoring system
+- 🔊 Sound effects for swaps, matches and invalid moves
+- ❌ Automatic reversal of invalid swaps
+- 🔁 Restart game button
+- 🎨 Custom candy-themed background and interface
+- 🖥️ Responsive game board sizing
+
+## 🕹️ How to Play
+
+1. Drag a candy onto an adjacent candy.
+2. Match three candies of the same colour horizontally or vertically.
+3. Earn 30 points for each group of three candies cleared.
+4. New candies automatically fall into empty spaces.
+5. Invalid moves are automatically reversed.
+6. Keep matching candies to increase your score!
+
+## 🛠️ Technologies Used
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![DOM](https://img.shields.io/badge/DOM_Manipulation-323330?style=for-the-badge)
+![Drag and Drop](https://img.shields.io/badge/Drag_and_Drop_API-8B5CF6?style=for-the-badge)
+![Web Animations](https://img.shields.io/badge/Web_Animations_API-FF4081?style=for-the-badge)
+![HTML Audio](https://img.shields.io/badge/HTML_Audio_API-009688?style=for-the-badge)
+
+## 📁 Project Structure
+
+```text
+Candy-Crush/
+├── images/
+│   ├── Blue.png
+│   ├── Green.png
+│   ├── Orange.png
+│   ├── Purple.png
+│   ├── Red.png
+│   ├── Yellow.png
+│   └── blank.png
+├── sounds/
+│   ├── swap.mp3
+│   ├── crush.mp3
+│   └── invalid.mp3
+├── background.jpg
+├── index.html
+├── styles.css
+├── script.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
+3. Open `index.html` in your browser or use the Live Server extension.
+4. Start playing!
+
+No additional dependencies or installations are required to run the game in a browser.
+
+## 📚 Learning Outcomes
+
+This project helped me practice:
+
+- Two-dimensional arrays
+- Nested loops
+- Event listeners
+- Asynchronous JavaScript
+- Game logic and state management
+- Match detection algorithms
+- DOM manipulation
+- Animation timing
+- Audio integration
+- Responsive web design
+- Debugging and testing
+
+## 📷 Screenshots
+
+###Gameplay
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/387c93bb-49fe-4d1a-a17f-33ab55d0d6da" />
+
+
+## 🔮 Future Improvements
+
+- 🏠 Main menu
+- 🗺️ Level selection
+- 🎯 Score targets
+- 🔢 Limited moves
+- 💾 High scores using localStorage
+- 🍫 Special candies and power-ups
+- 📱 Mobile touch controls
+- 🔇 Sound settings
+- ⏸️ Pause and resume
+- 🎉 Level completion screen
+
+## 👨‍💻 Developer
+
+Made by **Shaurya Parmar**
+
