@@ -75,17 +75,45 @@ No additional dependencies or installations are required to run the game in a br
 
 This project helped me practice:
 
-- Two-dimensional arrays
-- Nested loops
-- Event listeners
-- Asynchronous JavaScript
+- Two-dimensional arrays and array manipulation
+- Nested loops and conditional statements
+- JavaScript objects and level configurations
+- Functions and reusable code
+- Event listeners and event handling
+- Asynchronous JavaScript (`async/await`)
+- Promises and `Promise.all()`
 - Game logic and state management
 - Match detection algorithms
+- Candy swapping and adjacency validation
+- Drag and Drop API
 - DOM manipulation
-- Animation timing
-- Audio integration
+- Dynamic HTML element generation
+- Game loops using `setInterval()`
+- Web Animations API (WAAPI)
+- Animation timing and transitions
+- HTML Audio API and sound integration
+- Background music management
+- Volume controls and audio settings
+- Level progression and unlocking systems
+- Score tracking and target validation
+- World map navigation
+- Game progress persistence using `localStorage`
+- JSON serialisation and deserialisation
+- Dynamic user interface updates
+- Screen navigation and visibility management
+- Organising JavaScript across multiple files
+- Separation of concerns
+- CSS Grid and Flexbox
+- CSS animations and keyframes
 - Responsive web design
-- Debugging and testing
+- Browser Developer Tools
+- Error handling using `try`, `catch` and `finally`
+- Debugging and troubleshooting
+- Functional testing and temporary test configurations
+- AI-assisted software development
+- Code documentation and commenting
+- Git and GitHub version control
+- Technical documentation using Markdown
 
 ## 📷 Screenshots
 
