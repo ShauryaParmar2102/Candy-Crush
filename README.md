@@ -8,17 +8,47 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 ## 🎮 Features
 
 - 🍭 9×9 interactive candy board
+- 🌈 Six different candy colours
 - 🖱️ Drag-and-drop controls
 - 🔄 Smooth candy swapping animations
 - 💥 Automatic candy matching and removal
 - ⬇️ Falling candy animations
 - ✨ Automatic candy generation
+- 🎲 Randomised candy board generation
 - 🏆 Live scoring system
+- 🎯 Level-based target scores
+- 📈 Progressive level difficulty through increasing score targets
+- 🗺️ Interactive Candy Kingdom world map
+- 🔒 Locked and unlocked level system
+- 🔓 Automatic unlocking of subsequent levels
+- 💾 Automatic level progress saving using localStorage
+- 🎉 Dedicated level completion screen
+- 🏅 Animated celebration trophy
+- 📊 Final score and target score summary
+- ⏭️ Next level navigation
+- 🔂 Replay completed levels
 - 🔊 Sound effects for swaps, matches and invalid moves
+- 🎵 Looping background music outside gameplay
 - ❌ Automatic reversal of invalid swaps
-- 🔁 Restart game button
+- 🛡️ Adjacent candy swap validation
+- ⏳ Input protection during swap animations
+- 🔁 Restart game without refreshing the webpage
+- 🏠 Interactive main menu
+- 📖 Dedicated How to Play screen
+- ⚙️ Dedicated settings screen
+- 🎚️ Adjustable music and sound effect volumes
+- 🔇 Independent music and sound effect toggles
+- 💿 Persistent audio preferences
+- ↩️ Restore default settings
+- 🗑️ Reset saved game progress
+- ⚠️ Confirmation prompt before resetting progress
 - 🎨 Custom candy-themed background and interface
+- 🪟 Glass-style interface panels
+- ✨ Interactive button hover effects
+- 📜 Scrollable world map
 - 🖥️ Responsive game board sizing
+- ♿ Reduced-motion support for the celebration trophy
+- 🌐 Browser-based gameplay without additional installations
 
 ## 🕹️ How to Play
 
