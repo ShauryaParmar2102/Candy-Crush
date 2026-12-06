@@ -253,8 +253,8 @@ function crushThree() {
                 candy2.src = "./images/blank.png";
                 candy3.src = "./images/blank.png";
 
-                // Award 30 points for matching three candies
-                score += 30;
+                // Award 50 points for matching three candies
+                score += 50;
             }
         }
     }
