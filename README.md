@@ -89,8 +89,6 @@ This project helped me practice:
 
 ## 📷 Screenshots
 
-###Gameplay
-<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/387c93bb-49fe-4d1a-a17f-33ab55d0d6da" />
 
 
 ## 🔮 Future Improvements
