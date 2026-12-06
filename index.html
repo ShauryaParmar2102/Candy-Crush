@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Candy Crush</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main class="game-container">
+
+        <!-- Game title -->
+        <h1 class="game-title">🍬 Candy Crush</h1>
+
+        <!-- Scoreboard -->
+        <div class="score-panel">
+            <span class="score-label">SCORE</span>
+            <span id="score">0</span>
+        </div>
+
+        <!-- Candy game board -->
+        <div id="board"></div>
+
+        <!-- Game instructions -->
+        <p class="instructions">
+            Swap adjacent candies to match three or more!
+        </p>
+
+        <!-- Restart button -->
+        <button class="restart-btn" onclick="location.reload()">
+            ↻ Restart Game
+        </button>
+
+    </main>
+</body>
+</html>

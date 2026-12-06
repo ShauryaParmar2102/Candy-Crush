@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(
+        rgba(45, 15, 65, 0.25),
+        rgba(45, 15, 65, 0.45)
+    ), url("./background.jpg") no-repeat center center fixed;
+
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main game container */
+.game-container {
+    width: 100%;
+    max-width: 540px;
+    padding: 24px;
+    background: rgba(70, 25, 100, 0.65);
+    backdrop-filter: blur(12px);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border-radius: 30px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* Game title */
+.game-title {
+    font-size: clamp(28px, 6vw, 42px);
+    margin: 0 0 20px;
+    color: #fff4b8;
+    text-shadow: 0 4px 0 #a32b77;
+}
+
+/* Scoreboard */
+.score-panel {
+    background: linear-gradient(135deg, #ff75b5, #b83cba);
+    border: 3px solid #ffc8e7;
+    border-radius: 20px;
+    padding: 12px;
+    margin: 0 auto 20px;
+    max-width: 220px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.score-label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+#score {
+    display: block;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Game board */
+#board {
+    width: 100%;
+    max-width: 450px;
+    aspect-ratio: 1;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    grid-template-rows: repeat(9, minmax(0, 1fr));
+    background: rgba(32, 17, 65, 0.85);
+    border: 4px solid #e5baff;
+    border-radius: 16px;
+    overflow: hidden;
+    touch-action: none;
+    user-select: none;
+}
+
+/* Individual candy tiles */
+#board img {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    padding: 3px;
+    object-fit: contain;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-drag: element;
+}
+
+/* Selected candy */
+#board img.selected {
+    outline: 3px solid #ffdf65;
+    outline-offset: -3px;
+    background: rgba(255, 223, 101, 0.25);
+}
+
+/* Instructions */
+.instructions {
+    font-size: 14px;
+    color: #f5dcff;
+    margin: 20px 0;
+}
+
+/* Restart button */
+.restart-btn {
+    background: linear-gradient(135deg, #ff78b7, #df388e);
+    color: white;
+    border: 2px solid #ffb6da;
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, filter 0.2s;
+    box-shadow: 0 5px 0 #9c2463;
+}
+
+.restart-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.restart-btn:active {
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #9c2463;
+}
