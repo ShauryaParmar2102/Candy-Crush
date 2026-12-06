@@ -54,7 +54,7 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 
 1. Drag a candy onto an adjacent candy.
 2. Match three candies of the same colour horizontally or vertically.
-3. Earn 30 points for each group of three candies cleared.
+3. Earn 50 points for each group of three candies cleared.
 4. New candies automatically fall into empty spaces.
 5. Invalid moves are automatically reversed.
 6. Keep matching candies to increase your score!
