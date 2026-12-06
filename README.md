@@ -58,7 +58,7 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 4. New candies automatically fall into empty spaces.
 5. Invalid moves are automatically reversed.
 6. Keep matching candies to increase your score!
-7. 
+
 ## 🕹️ Controls
 
 | Control | Action |
