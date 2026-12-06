@@ -101,7 +101,7 @@ Candy-Crush/
 
 No additional dependencies or installations are required to run the game in a browser.
 
-## 📚 Learning Outcomes
+## 📚 Things Practiced
 
 This project helped me practice:
 
@@ -143,6 +143,16 @@ This project helped me practice:
 - AI-assisted software development
 - Code documentation and commenting
 - Git and GitHub version control
+- Technical documentation using Markdown
+- Modular code organisation
+- Separation of concerns
+- Incremental feature development
+- User interface and user experience design (UI/UX)
+- Gameplay balancing and difficulty progression
+- Functional testing of gameplay mechanics
+- AI-assisted development and problem-solving
+- Code maintainability and readability
+- Version control using Git and GitHub
 - Technical documentation using Markdown
 
 
