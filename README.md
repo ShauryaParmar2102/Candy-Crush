@@ -59,6 +59,18 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 5. Invalid moves are automatically reversed.
 6. Keep matching candies to increase your score!
 
+🕹️ Controls
+
+Control	Action
+🖱️ Left-click and hold	Select a candy
+⬅️ Drag left	Swap with the candy on the left
+➡️ Drag right	Swap with the candy on the right
+⬆️ Drag up	Swap with the candy above
+⬇️ Drag down	Swap with the candy below
+🖱️ Release mouse button	Complete the swap
+
+Note: Candies can only be swapped with adjacent candies horizontally or vertically. Swaps that do not create a valid match are automatically reversed.
+
 ## 🛠️ Technologies Used
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
