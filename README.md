@@ -8,17 +8,47 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 ## 🎮 Features
 
 - 🍭 9×9 interactive candy board
+- 🌈 Six different candy colours
 - 🖱️ Drag-and-drop controls
 - 🔄 Smooth candy swapping animations
 - 💥 Automatic candy matching and removal
 - ⬇️ Falling candy animations
 - ✨ Automatic candy generation
+- 🎲 Randomised candy board generation
 - 🏆 Live scoring system
+- 🎯 Level-based target scores
+- 📈 Progressive level difficulty through increasing score targets
+- 🗺️ Interactive Candy Kingdom world map
+- 🔒 Locked and unlocked level system
+- 🔓 Automatic unlocking of subsequent levels
+- 💾 Automatic level progress saving using localStorage
+- 🎉 Dedicated level completion screen
+- 🏅 Animated celebration trophy
+- 📊 Final score and target score summary
+- ⏭️ Next level navigation
+- 🔂 Replay completed levels
 - 🔊 Sound effects for swaps, matches and invalid moves
+- 🎵 Looping background music outside gameplay
 - ❌ Automatic reversal of invalid swaps
-- 🔁 Restart game button
+- 🛡️ Adjacent candy swap validation
+- ⏳ Input protection during swap animations
+- 🔁 Restart game without refreshing the webpage
+- 🏠 Interactive main menu
+- 📖 Dedicated How to Play screen
+- ⚙️ Dedicated settings screen
+- 🎚️ Adjustable music and sound effect volumes
+- 🔇 Independent music and sound effect toggles
+- 💿 Persistent audio preferences
+- ↩️ Restore default settings
+- 🗑️ Reset saved game progress
+- ⚠️ Confirmation prompt before resetting progress
 - 🎨 Custom candy-themed background and interface
+- 🪟 Glass-style interface panels
+- ✨ Interactive button hover effects
+- 📜 Scrollable world map
 - 🖥️ Responsive game board sizing
+- ♿ Reduced-motion support for the celebration trophy
+- 🌐 Browser-based gameplay without additional installations
 
 ## 🕹️ How to Play
 
@@ -75,21 +105,62 @@ No additional dependencies or installations are required to run the game in a br
 
 This project helped me practice:
 
-- Two-dimensional arrays
-- Nested loops
-- Event listeners
-- Asynchronous JavaScript
+- Two-dimensional arrays and array manipulation
+- Nested loops and conditional statements
+- JavaScript objects and level configurations
+- Functions and reusable code
+- Event listeners and event handling
+- Asynchronous JavaScript (`async/await`)
+- Promises and `Promise.all()`
 - Game logic and state management
 - Match detection algorithms
+- Candy swapping and adjacency validation
+- Drag and Drop API
 - DOM manipulation
-- Animation timing
-- Audio integration
+- Dynamic HTML element generation
+- Game loops using `setInterval()`
+- Web Animations API (WAAPI)
+- Animation timing and transitions
+- HTML Audio API and sound integration
+- Background music management
+- Volume controls and audio settings
+- Level progression and unlocking systems
+- Score tracking and target validation
+- World map navigation
+- Game progress persistence using `localStorage`
+- JSON serialisation and deserialisation
+- Dynamic user interface updates
+- Screen navigation and visibility management
+- Organising JavaScript across multiple files
+- Separation of concerns
+- CSS Grid and Flexbox
+- CSS animations and keyframes
 - Responsive web design
-- Debugging and testing
+- Browser Developer Tools
+- Error handling using `try`, `catch` and `finally`
+- Debugging and troubleshooting
+- Functional testing and temporary test configurations
+- AI-assisted software development
+- Code documentation and commenting
+- Git and GitHub version control
+- Technical documentation using Markdown
 
 ## 📷 Screenshots
 
+### 🍬 Main Menu
+<img width="1912" height="872" alt="image" src="https://github.com/user-attachments/assets/7dded8f1-803b-495c-9f85-a9ce067da241" />
 
+### 🗺️ Candy Kingdom – World Map
+<img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/b2c16d00-5ecd-44df-ae52-4648d5aac45d" />
+
+### 📖 How to Play
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/62f59f33-30c0-4844-8690-995eee2fab6c" />
+
+### ⚙️ Settings and Audio Controls
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/259b3636-8704-4270-87c1-c71945ff07cb" />
+
+### 🎮 Gameplay – Candy Matching
+<img width="1917" height="876" alt="image" src="https://github.com/user-attachments/assets/a5291e8f-cdc7-4eed-a5c0-435621f5b7a4" />
 
 ## 🔮 Future Improvements
 
