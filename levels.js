@@ -73,16 +73,7 @@ function checkLevelCompletion() {
         // Save unlocked levels to localStorage
         localStorage.setItem("unlockedLevel", unlockedLevel);
 
-        // Display the level completion message
-        alert("🎉 Level " + currentLevel + " Complete!");
-
-        // Hide the game screen
-        gameScreen.hidden = true;
-
-        // Display the world map
-        worldMap.hidden = false;
-
-        // Refresh the world map with the newly unlocked level
-        generateWorldMap();
+        // Display the new level completion screen
+        showLevelComplete();
     }
 }

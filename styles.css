@@ -431,3 +431,114 @@ body {
     max-height: calc(100dvh - 20px);
     overflow-y: auto;
 }
+
+/* Keep the instructions screen within the viewport */
+#instructions-screen {
+    max-width: 500px;
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+}
+
+/* Arrange the instruction cards vertically */
+.instructions-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+/* Give each instruction its own styled card */
+.instruction-card {
+    background: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+/* Style the instruction headings */
+.instruction-card h3 {
+    color: #fff4b8;
+    font-size: 16px;
+    margin: 0 0 5px;
+}
+
+/* Style the instruction descriptions */
+.instruction-card p {
+    color: #f5dcff;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Add spacing below the return button */
+#instructions-back-btn {
+    margin-top: 5px;
+}
+
+/* Style the level completion screen */
+#level-complete-screen {
+    max-width: 500px;
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+}
+
+/* Style the celebration trophy */
+.completion-trophy {
+    font-size: 85px;
+    margin: 15px 0;
+    animation: trophyBounce 1.5s infinite;
+}
+
+/* Animate the trophy bouncing up and down */
+@keyframes trophyBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* Arrange the final score and target score cards */
+.completion-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/* Style the congratulations message */
+#completion-message {
+    font-size: 18px;
+    color: #fff4b8;
+    font-weight: bold;
+}
+
+/* Style the next level unlock message */
+#unlock-message {
+    color: #fff4b8;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+/* Add spacing between the completion buttons */
+#level-complete-screen .menu-buttons {
+    gap: 12px;
+    margin: 20px auto;
+}
+
+/* Highlight the next level button */
+#next-level-btn {
+    background: linear-gradient(135deg, #66bb6a, #2e7d32);
+    border: 2px solid #a5d6a7;
+}
+
+/* Respect the player's reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+    .completion-trophy {
+        animation: none;
+    }
+}

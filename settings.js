@@ -99,3 +99,42 @@ document.getElementById("reset-settings-btn").addEventListener("click", function
 // Load and apply saved settings when the page loads
 updateSettingsDisplay();
 applySettings();
+
+// Reset all saved game progress
+document.getElementById("reset-progress-btn").addEventListener("click", function () {
+
+    // Ask the player to confirm before resetting progress
+    const confirmed = confirm(
+        "Are you sure you want to reset all game progress back to Level 1? This cannot be undone."
+    );
+
+    // Cancel the reset if the player selects Cancel
+    if (!confirmed) return;
+
+    // Reset unlocked levels back to Level 1
+    unlockedLevel = 1;
+
+    // Reset the current level
+    currentLevel = 1;
+
+    // Reset the current score
+    score = 0;
+
+    // Reset the level completion status
+    levelCompleted = false;
+
+    // Save the reset progress to localStorage
+    localStorage.setItem("unlockedLevel", 1);
+
+    // Update the score display
+    document.getElementById("score").textContent = score;
+
+    // Update the level number and target score
+    updateLevelDisplay();
+
+    // Refresh the world map and lock subsequent levels
+    generateWorldMap();
+
+    // Notify the player that progress has been reset
+    alert("Game progress has been reset to Level 1!");
+});

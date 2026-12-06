@@ -31,10 +31,14 @@ invalidSound.volume = 0.3;
 
 // Starts the game automatically once the webpage has fully loaded
 window.onload = function() {
+
     startGame();
 
     // Check for and remove matching candies
     window.setInterval(function() {
+
+        // Prevent gameplay when the game screen is hidden
+        if (document.getElementById("game-screen").hidden) return;
 
         // Prevent updates during swap animations
         if (isAnimating) return;
@@ -46,7 +50,7 @@ window.onload = function() {
         // Check whether the current level has been completed
         checkLevelCompletion();
 
-    }, 100)
+    }, 100);
 }
 
 // Return a randomly selected candy colour from the candies array

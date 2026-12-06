@@ -14,6 +14,7 @@
     <script src="levels.js" defer></script>
     <script src="worldMap.js" defer></script>
     <script src="settings.js" defer></script>
+    <script src="levelComplete.js" defer></script>
 </head>
 
 <body>
@@ -173,6 +174,11 @@
                 ↻ Reset to Defaults
             </button>
 
+            <!-- Reset all saved level progress back to Level 1 -->
+            <button class="menu-btn reset-progress-btn" id="reset-progress-btn">
+                🗑️ Reset Game Progress
+            </button>
+
             <!-- Return to the main menu -->
             <button class="menu-btn" id="settings-back-btn">
                 🏠 Main Menu
@@ -250,6 +256,67 @@
 
             <!-- Return to main menu button -->
             <button class="menu-btn" id="menu-btn">
+                🏠 Main Menu
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- Level completion screen -->
+    <main class="game-container" id="level-complete-screen" hidden>
+
+        <!-- Level completion title -->
+        <h1 class="game-title">🏆 Level Complete!</h1>
+
+        <!-- Animated celebration trophy -->
+        <div class="completion-trophy">
+            🏆
+        </div>
+
+        <!-- Dynamically display the congratulations message -->
+        <p id="completion-message" class="instructions"></p>
+
+        <!-- Final level statistics -->
+        <div class="completion-stats">
+
+            <!-- Display the player's final score -->
+            <div class="stat-card">
+                <span>FINAL SCORE</span>
+                <strong id="final-score">0</strong>
+            </div>
+
+            <!-- Display the completed level's target score -->
+            <div class="stat-card">
+                <span>TARGET SCORE</span>
+                <strong id="final-target">0</strong>
+            </div>
+
+        </div>
+
+        <!-- Display the next level unlock message -->
+        <p id="unlock-message"></p>
+
+        <!-- Level completion buttons -->
+        <div class="menu-buttons">
+
+            <!-- Continue to the next unlocked level -->
+            <button class="menu-btn" id="next-level-btn">
+                ▶ Next Level
+            </button>
+
+            <!-- Replay the completed level -->
+            <button class="menu-btn" id="replay-level-btn">
+                🔄 Replay Level
+            </button>
+
+            <!-- Return to the world map -->
+            <button class="menu-btn" id="completion-map-btn">
+                🗺️ World Map
+            </button>
+
+            <!-- Return to the main menu -->
+            <button class="menu-btn" id="completion-menu-btn">
                 🏠 Main Menu
             </button>
 
