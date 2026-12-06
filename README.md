@@ -62,11 +62,17 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 🕹️ Controls
 
 Control	Action
+
 🖱️ Left-click and hold	Select a candy
+
 ⬅️ Drag left	Swap with the candy on the left
+
 ➡️ Drag right	Swap with the candy on the right
+
 ⬆️ Drag up	Swap with the candy above
+
 ⬇️ Drag down	Swap with the candy below
+
 🖱️ Release mouse button	Complete the swap
 
 Note: Candies can only be swapped with adjacent candies horizontally or vertically. Swaps that do not create a valid match are automatically reversed.
