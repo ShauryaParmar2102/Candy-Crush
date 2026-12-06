@@ -19,6 +19,16 @@ var otherTile;
 // Prevent overlapping animations
 var isAnimating = false;
 
+// Initialise sound effects
+var swapSound = new Audio("./sounds/swap.mp3");
+var crushSound = new Audio("./sounds/crush.mp3");
+var invalidSound = new Audio("./sounds/invalid.mp3");
+
+// Set sound effect volumes
+swapSound.volume = 0.4;
+crushSound.volume = 0.5;
+invalidSound.volume = 0.3;
+
 // Starts the game automatically once the webpage has fully loaded
 window.onload = function() {
     startGame();
@@ -98,7 +108,14 @@ function dragStart(e) {
     currTile = this;
     otherTile = null;
 
-    e.dataTransfer.setData("text/plain", this.id);
+    // Hide the default browser drag ghost image
+    let transparentImage = document.createElement("canvas");
+    transparentImage.width = 1;
+    transparentImage.height = 1;
+    e.dataTransfer.setDragImage(transparentImage, 0, 0);
+
+    // Hide the default ghost image when dragging candies
+    e.dataTransfer.setDragImage(document.createElement("canvas"), 0, 0);
 }
 
 // Allow the dragged candy to be dropped onto another tile
@@ -164,6 +181,9 @@ async function dragEnd() {
 
     try {
 
+        // Play swapping sound
+        playSound(swapSound);
+
         // Animate the candies swapping positions
         await animateSwap(currTile, otherTile);
 
@@ -171,6 +191,10 @@ async function dragEnd() {
 
         // Reverse the swap if no match is created
         if (!validMove) {
+
+            // Play invalid move sound
+            playSound(invalidSound);
+
             await animateSwap(currTile, otherTile);
         }
 
@@ -185,10 +209,18 @@ async function dragEnd() {
 // Remove matching candies and update the player's displayed score
 function crushCandy() {
 
-    // Call the crushThree() function to find and remove matching candies
-    crushThree()
+    // Store the previous score
+    let previousScore = score;
 
-     // Update the score displayed on the webpage
+    // Find and remove matching candies
+    crushThree();
+
+    // Play crushing sound when candies are matched
+    if (score > previousScore) {
+        playSound(crushSound);
+    }
+
+    // Update the score displayed on the webpage
     document.getElementById("score").innerText = score;
 }
 
@@ -354,7 +386,7 @@ function generateCandy() {
     }
 }
 
-// Animate two candies swapping positions
+// Use the Web Animations API to animate two candies swapping positions
 async function animateSwap(tile1, tile2) {
 
     // Get the position of both candy tiles
@@ -399,4 +431,16 @@ async function animateSwap(tile1, tile2) {
     // Reset the animation positions
     animation1.cancel();
     animation2.cancel();
+}
+
+// Play a sound effect
+function playSound(sound) {
+
+    // Reset the sound to the beginning
+    sound.currentTime = 0;
+
+    // Play the sound
+    sound.play().catch(error => {
+        console.log("Sound playback failed:", error);
+    });
 }
