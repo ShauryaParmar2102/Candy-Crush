@@ -59,9 +59,7 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 5. Invalid moves are automatically reversed.
 6. Keep matching candies to increase your score!
 
-🕹️ Controls
-
-Control	Action
+## 🕹️ Controls
 
 🖱️ Left-click and hold	Select a candy
 
