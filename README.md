@@ -1,7 +1,7 @@
 
 # 🍬 Candy Crush Clone
 
-A browser-based match-three puzzle game inspired by Candy Crush, built using HTML, CSS and vanilla JavaScript.
+A browser-based match-three puzzle game inspired by Candy Crush, built using HTML, CSS and JavaScript.
 
 Swap adjacent candies, match three or more of the same colour, earn points and create chain reactions!
 
@@ -31,13 +31,13 @@ Swap adjacent candies, match three or more of the same colour, earn points and c
 
 ## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- JavaScript
-- DOM Manipulation
-- HTML Drag and Drop API
-- Web Animations API
-- HTML Audio API
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![DOM](https://img.shields.io/badge/DOM_Manipulation-323330?style=for-the-badge)
+![Drag and Drop](https://img.shields.io/badge/Drag_and_Drop_API-8B5CF6?style=for-the-badge)
+![Web Animations](https://img.shields.io/badge/Web_Animations_API-FF4081?style=for-the-badge)
+![HTML Audio](https://img.shields.io/badge/HTML_Audio_API-009688?style=for-the-badge)
 
 ## 📁 Project Structure
 
