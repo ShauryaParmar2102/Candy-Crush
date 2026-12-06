@@ -89,7 +89,20 @@ This project helped me practice:
 
 ## 📷 Screenshots
 
+### 🍬 Main Menu
+<img width="1912" height="872" alt="image" src="https://github.com/user-attachments/assets/7dded8f1-803b-495c-9f85-a9ce067da241" />
 
+### 🗺️ Candy Kingdom – World Map
+<img width="1917" height="868" alt="image" src="https://github.com/user-attachments/assets/b2c16d00-5ecd-44df-ae52-4648d5aac45d" />
+
+### 📖 How to Play
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/62f59f33-30c0-4844-8690-995eee2fab6c" />
+
+### ⚙️ Settings and Audio Controls
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/259b3636-8704-4270-87c1-c71945ff07cb" />
+
+### 🎮 Gameplay – Candy Matching
+<img width="1917" height="876" alt="image" src="https://github.com/user-attachments/assets/a5291e8f-cdc7-4eed-a5c0-435621f5b7a4" />
 
 ## 🔮 Future Improvements
 
