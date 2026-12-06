@@ -145,6 +145,7 @@ This project helped me practice:
 - Git and GitHub version control
 - Technical documentation using Markdown
 
+
 ## 📷 Screenshots
 
 ### 🍬 Main Menu
