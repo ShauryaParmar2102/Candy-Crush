@@ -162,6 +162,10 @@ This project helped me practice:
 ### 🎮 Gameplay – Candy Matching
 <img width="1917" height="876" alt="image" src="https://github.com/user-attachments/assets/a5291e8f-cdc7-4eed-a5c0-435621f5b7a4" />
 
+### 🏆 Level Completion Screen
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/af95d7e3-9ef4-4fcf-a1fc-ee1516429377" />
+
+
 ## 🔮 Future Improvements
 
 - 🏠 Main menu
