@@ -4,20 +4,232 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Candy Crush</title>
+
+    <!-- Stylesheet -->
     <link rel="stylesheet" href="styles.css">
+
+    <!-- JavaScript files -->
     <script src="script.js" defer></script>
+    <script src="menu.js" defer></script>
+    <script src="levels.js" defer></script>
+    <script src="worldMap.js" defer></script>
+    <script src="settings.js" defer></script>
 </head>
 
 <body>
-    <main class="game-container">
+
+    <!-- Main menu -->
+    <main class="game-container" id="main-menu">
 
         <!-- Game title -->
         <h1 class="game-title">🍬 Candy Crush</h1>
 
-        <!-- Scoreboard -->
-        <div class="score-panel">
-            <span class="score-label">SCORE</span>
-            <span id="score">0</span>
+        <!-- Welcome message -->
+        <p class="instructions">
+            🍭 Your sweet adventure awaits!
+        </p>
+
+        <!-- Main menu buttons -->
+        <div class="menu-buttons">
+
+            <!-- Play game button -->
+            <button class="menu-btn" id="play-btn">
+                ▶ Play Game
+            </button>
+
+            <!-- Open the How to Play screen -->
+            <button class="menu-btn" id="instructions-btn">
+                📖 How to Play
+            </button>
+
+            <!-- Open the settings menu -->
+            <button class="menu-btn" id="settings-btn">
+                ⚙️ Settings
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- How to Play screen -->
+    <main class="game-container" id="instructions-screen" hidden>
+
+        <!-- Instructions title -->
+        <h1 class="game-title">📖 How to Play</h1>
+
+        <!-- Instructions container -->
+        <div class="instructions-panel">
+
+            <!-- Explain candy swapping -->
+            <div class="instruction-card">
+                <h3>🍬 Swap Candies</h3>
+                <p>
+                    Drag a candy onto an adjacent candy to swap them.
+                </p>
+            </div>
+
+            <!-- Explain candy matching -->
+            <div class="instruction-card">
+                <h3>🍭 Match Three</h3>
+                <p>
+                    Match three or more identical candies
+                    horizontally or vertically.
+                </p>
+            </div>
+
+            <!-- Explain the scoring system -->
+            <div class="instruction-card">
+                <h3>⭐ Earn Points</h3>
+                <p>
+                    Crush candies to increase your score.
+                </p>
+            </div>
+
+            <!-- Explain invalid moves -->
+            <div class="instruction-card">
+                <h3>🔄 Invalid Moves</h3>
+                <p>
+                    Swaps that do not create a match will
+                    automatically be reversed.
+                </p>
+            </div>
+
+            <!-- Explain level progression -->
+            <div class="instruction-card">
+                <h3>🏆 Complete Levels</h3>
+                <p>
+                    Reach the target score to unlock the next level.
+                </p>
+            </div>
+
+            <!-- Explain automatic progress saving -->
+            <div class="instruction-card">
+                <h3>💾 Save Progress</h3>
+                <p>
+                    Your unlocked levels are automatically saved
+                    when you complete a level.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Return to the main menu -->
+        <button class="menu-btn" id="instructions-back-btn">
+            🏠 Main Menu
+        </button>
+
+    </main>
+
+    <!-- Settings screen -->
+    <main class="game-container" id="settings-screen" hidden>
+
+        <!-- Settings title -->
+        <h1 class="game-title">⚙️ Settings</h1>
+
+        <!-- Audio settings container -->
+        <div class="settings-panel">
+
+            <!-- Background music toggle -->
+            <div class="settings-row">
+                <label for="music-toggle">
+                    🎵 Background Music
+                </label>
+                <input type="checkbox" id="music-toggle" checked>
+            </div>
+
+            <!-- Music volume slider -->
+            <div class="settings-volume">
+                <label for="music-volume">
+                    Music Volume
+                </label>
+                <input type="range" id="music-volume"
+                       min="0" max="100" value="25">
+            </div>
+
+            <!-- Sound effects toggle -->
+            <div class="settings-row">
+                <label for="sound-toggle">
+                    🔊 Sound Effects
+                </label>
+                <input type="checkbox" id="sound-toggle" checked>
+            </div>
+
+            <!-- Sound effects volume slider -->
+            <div class="settings-volume">
+                <label for="sound-volume">
+                    Sound Effects Volume
+                </label>
+                <input type="range" id="sound-volume"
+                       min="0" max="100" value="50">
+            </div>
+
+        </div>
+
+        <!-- Settings menu buttons -->
+        <div class="menu-buttons">
+
+            <!-- Restore default settings -->
+            <button class="menu-btn" id="reset-settings-btn">
+                ↻ Reset to Defaults
+            </button>
+
+            <!-- Return to the main menu -->
+            <button class="menu-btn" id="settings-back-btn">
+                🏠 Main Menu
+            </button>
+
+        </div>
+
+    </main>
+
+    <!-- World map screen -->
+    <main class="game-container" id="world-map" hidden>
+
+        <!-- World map title -->
+        <h1 class="game-title">🗺️ Candy Kingdom</h1>
+
+        <!-- World map instructions -->
+        <p class="instructions">
+            Select a level to begin!
+        </p>
+
+        <!-- Dynamically generated level buttons -->
+        <div id="level-buttons"></div>
+
+        <!-- Return to main menu -->
+        <button class="menu-btn" id="map-back-btn">
+            🏠 Main Menu
+        </button>
+
+    </main>
+
+    <!-- Game screen -->
+    <main class="game-container" id="game-screen" hidden>
+
+        <!-- Game title -->
+        <h1 class="game-title">🍬 Candy Crush</h1>
+
+        <!-- Game statistics -->
+        <div class="game-stats">
+
+            <!-- Current score -->
+            <div class="stat-card">
+                <span>SCORE</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <!-- Current level number -->
+            <div class="stat-card">
+                <span>LEVEL</span>
+                <strong id="level-number">1</strong>
+            </div>
+
+            <!-- Target score for the current level -->
+            <div class="stat-card">
+                <span>TARGET</span>
+                <strong id="target-score">500</strong>
+            </div>
+
         </div>
 
         <!-- Candy game board -->
@@ -28,11 +240,22 @@
             Swap adjacent candies to match three or more!
         </p>
 
-        <!-- Restart button -->
-        <button class="restart-btn" onclick="location.reload()">
-            ↻ Restart Game
-        </button>
+        <!-- Game controls -->
+        <div class="game-controls">
+
+            <!-- Restart button -->
+            <button class="restart-btn" id="restart-btn">
+                ↻ Restart Game
+            </button>
+
+            <!-- Return to main menu button -->
+            <button class="menu-btn" id="menu-btn">
+                🏠 Main Menu
+            </button>
+
+        </div>
 
     </main>
+
 </body>
 </html>

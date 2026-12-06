@@ -43,6 +43,9 @@ window.onload = function() {
         slideCandy();
         generateCandy();
 
+        // Check whether the current level has been completed
+        checkLevelCompletion();
+
     }, 100)
 }
 
