@@ -170,6 +170,53 @@ This project helped me practice:
 - Version control using Git and GitHub
 - Technical documentation using Markdown
 
+## 📁 Project File Structure
+
+The project is organised into separate HTML, CSS and JavaScript files to keep the gameplay logic, level progression, menus and settings easier to manage.
+
+| 📄 File / Folder | 📝 Description |
+|---|---|
+| `index.html` | Contains the main HTML structure, including the game board, main menu, settings, world map, instructions and level completion screen. |
+| `styles.css` | Controls the visual appearance of the game, including candy layouts, backgrounds, buttons, menus, animations and responsive styling. |
+| `script.js` | Contains the main Candy Crush gameplay logic, including generating the 9×9 board, dragging and swapping candies, detecting matches, updating the score, dropping candies and generating replacements. |
+| `menu.js` | Manages the main menu, screen navigation and background music playback. |
+| `levels.js` | Stores the 20 level configurations, target scores, current level and logic for checking level completion and unlocking new levels. |
+| `levelComplete.js` | Manages the level completion screen, displays the final score and provides options to continue, replay, return to the world map or open the main menu. |
+| `worldMap.js` | Manages the Candy Kingdom world map, level selection and access to unlocked levels. |
+| `settings.js` | Handles game settings and user preferences, including audio controls. |
+| `pause.js` | Currently an empty file, reserved for a future pause and resume feature. |
+| `background.jpg` | Background image used for the game's visual design. |
+| `images/` | Contains candy images, including regular candies, striped candies, wrapped candies and other game graphics. |
+| `sounds/` | Contains the audio files used for swapping candies, crushing matches, invalid moves and menu background music. |
+| `README.md` | Provides project documentation, including the game's features, technologies, installation instructions, screenshots and future improvements. |
+
+### 🔊 Sound Files
+
+| File | Description |
+|---|---|
+| `swap.mp3` | Plays when the player swaps two candies. |
+| `crush.mp3` | Plays when matching candies are cleared from the board. |
+| `invalid.mp3` | Plays when a candy swap does not create a valid match. |
+| `menu-music.mp3` | Background music played outside active gameplay. |
+
+### 🍬 Image Assets
+
+The `images/` folder contains several types of candy sprites:
+
+- 🍬 **Regular candies** — The standard coloured candies used on the game board.
+- 🌈 **Striped candies** — Horizontal and vertical striped candy graphics.
+- 🎁 **Wrapped candies** — Special wrapped candy graphics.
+- 🍫 **Chocolate candy** — Additional special candy artwork.
+- ⬜ **Blank tile** — Used when matched candies are removed before replacements appear.
+
+Some special candy graphics are included as assets for further gameplay development.
+
+### 🧩 Code Organisation
+
+The project separates responsibilities across multiple JavaScript files rather than placing all functionality into one large script.
+
+This makes the code easier to read, debug, maintain and extend with new features in the future.
+
 
 ## 📷 Screenshots
 
